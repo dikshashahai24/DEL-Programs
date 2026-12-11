@@ -2,10 +2,10 @@
 
 Each `pNN_*.py` has the exact question as its docstring, then the full solution. Every script prints the numbers a report needs and saves PNG plots (`pNN_*.png`).
 
-## Run (Google Colab, GPU: Runtime > Change runtime type > T4)
+## Run (GPU recommended)
 ```
-!pip -q install datasets huggingface_hub scikit-learn librosa matplotlib
-!python p01_neuron_activations.py        # etc.  (or paste the file into a cell)
+pip install datasets huggingface_hub scikit-learn librosa matplotlib
+python p01_neuron_activations.py        # etc.  (or paste the file into a cell)
 ```
 - `SMOKE=1 python pNN_*.py` = 10-second dry run on synthetic data (checks the code only; NEVER quote those numbers).
 - `SEEDS=3 python p06_*.py` / `p09_*.py` give mean ± std (better for ablation tables).
@@ -38,7 +38,7 @@ Write your report from YOUR printed tables. If a result goes against the textboo
 **Say:** parameters = K·K·Cin·Cout + Cout; padding "same" = (K−1)/2; stride downsamples; pooling gives small translation invariance.
 
 ## Program 5 – Residual CNN, BN, augmentation, transfer learning, Grad-CAM
-**Show:** 6-run table (plain/residual × BN × augmentation) with params and test acc; frozen vs partial fine-tuning (trainable params, accuracy, time) with MobileNetV2 (needs internet for ImageNet weights – works on Colab); feature maps (stem / stage 1 / stage 3); Grad-CAM grid for both models.
+**Show:** 6-run table (plain/residual × BN × augmentation) with params and test acc; frozen vs partial fine-tuning (trainable params, accuracy, time) with MobileNetV2 (needs internet for ImageNet weights – needs internet); feature maps (stem / stage 1 / stage 3); Grad-CAM grid for both models.
 **Say:** residual y = F(x)+x; BN stabilises/speeds training; frozen = fast, little overfit; partial fine-tuning = better adaptation, lower LR for pretrained layers; Grad-CAM = ReLU(Σ_k mean(∂score/∂A_k)·A_k).
 
 ## Program 6 – 1D CNN text classifier (AG News)

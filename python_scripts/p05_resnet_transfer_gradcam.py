@@ -4,8 +4,8 @@ QUESTION: Implement residual connections and compare plain and residual CNNs. Ap
 and batch normalization. Using a pretrained lightweight CNN, compare frozen feature extraction with
 partial fine-tuning on a CIFAR-10 subset. Visualize feature maps and Grad-CAM explanations.
 
-Install (Colab): pip install -q datasets   (torchvision is preinstalled)
-SMOKE=1 -> synthetic data + untrained backbone, tiny run. Real run: use a GPU (T4 is fine, ~10 min).
+Install: pip install -q datasets   (torchvision is preinstalled)
+SMOKE=1 -> synthetic data + untrained backbone, tiny run. Real run: use a GPU (~10 min).
 """
 import os, time, copy
 import numpy as np

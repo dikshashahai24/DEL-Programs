@@ -10,7 +10,7 @@ FROM SCRATCH: scaled_dot_product_attention, MultiHeadAttention, sinusoidal Posit
 EXTENSION   : "ConvTransformer" - a depthwise 1D convolution (kernel 3) before attention in every block injects LOCAL n-gram context
               (attention is global but position-agnostic; convolution is local). Ablations: no positional encoding, plain vs conv.
 BASELINES   : multi-kernel TextCNN, BiGRU.
-Install (Colab): pip install -q datasets scikit-learn      SMOKE=1 -> synthetic data, tiny run.
+Install: pip install -q datasets scikit-learn      SMOKE=1 -> synthetic data, tiny run.
 """
 import os, re, math, time, random
 from collections import Counter

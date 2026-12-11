@@ -5,7 +5,7 @@ MLP on a subset of Fashion-MNIST, compare selected momentum-based and adaptive o
 and scheduled learning rates. Investigate overfitting, evaluate dropout, L2 regularization, and data
 augmentation, apply early stopping, and compare plain and residual MLPs under controlled training conditions.
 
-PyTorch. Set SMOKE=1 for a fast run with synthetic data (CPU, ~1 min). Real run: Colab T4 or CPU, ~10-15 min.
+PyTorch. Set SMOKE=1 for a fast run with synthetic data (CPU, ~1 min). Real run: GPU or CPU, ~10-15 min.
 """
 import os, time, copy
 import numpy as np

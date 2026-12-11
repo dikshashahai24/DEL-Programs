@@ -4,7 +4,7 @@ QUESTION: Introduce the Hugging Face Hub, dataset loading, and model cards. Impl
 max-pooling using NumPy. Explore kernel size, stride, and padding, and build a basic CNN for CIFAR-10
 classification.
 
-Install (Colab):  pip install -q datasets huggingface_hub
+Install: pip install -q datasets huggingface_hub
 SMOKE=1 -> synthetic data, tiny run.  Real run: GPU recommended (~3 min), CPU uses a smaller subset.
 """
 import os, time

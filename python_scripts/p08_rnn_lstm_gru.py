@@ -4,7 +4,7 @@ QUESTION: Compare SimpleRNN, LSTM, and GRU on a synthetic memory task. Investiga
 gradients and gradient clipping. Extend a sentiment classifier to stacked or bidirectional recurrent layers,
 with masking for padded sequences. Compare performance, parameter count, and training time.
 
-Install (Colab): pip install -q datasets
+Install: pip install -q datasets
 SMOKE=1 -> synthetic data + tiny sizes.
 """
 import os, re, time, random

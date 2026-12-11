@@ -10,7 +10,7 @@ MY EXTENSION: character-word feature fusion (+ robustness to spelling errors).
   - fusion      : concatenate both max-pooled feature vectors -> dropout -> linear
   - ablation    : word-only / char-only / fusion / fusion + spelling-noise training, evaluated on CLEAN and NOISY test text.
 
-Install (Colab): pip install -q datasets scikit-learn
+Install: pip install -q datasets scikit-learn
 SMOKE=1 -> synthetic text, tiny run.  SEEDS=3 for mean+-std over 3 seeds (recommended for the final report).
 """
 import os, re, time, random
