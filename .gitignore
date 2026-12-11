@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Generated outputs (re-created by running the programs)
+*.png
+MODEL_CARD_*.md
+*.npz
+*.pt
+*.pth
+
+# Downloaded datasets
+data/
+free-spoken-digit-dataset/
