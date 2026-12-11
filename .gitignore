@@ -15,3 +15,9 @@ MODEL_CARD_*.md
 # Downloaded datasets
 data/
 free-spoken-digit-dataset/
+
+# Kept locally only
+README.md
+README_MARKS_GUIDE.md
+main.py
+requirements.txt

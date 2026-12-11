@@ -1,8 +1,0 @@
-numpy
-matplotlib
-torch
-torchvision
-scikit-learn
-datasets
-huggingface_hub
-librosa
