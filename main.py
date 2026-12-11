@@ -1,5 +1,5 @@
 """
-Deep Learning Lab - main launcher for Programs 1-10.
+DEL Lab - main launcher for Programs 1-10.
 
 Usage:
     python main.py              # interactive menu
@@ -32,7 +32,7 @@ PROGRAMS = {
 
 
 def list_programs():
-    print("\nDeep Learning Lab - Programs")
+    print("\nDEL Lab - Programs")
     print("-" * 78)
     for n, (fname, desc) in PROGRAMS.items():
         print(f"  {n:>2}. {desc}\n      [{fname}]")
