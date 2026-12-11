@@ -49,7 +49,7 @@ def run_program(n, smoke=False):
         env["SMOKE"] = "1"
     env.setdefault("MPLBACKEND", "Agg")  # save plots to PNG without opening windows
     start = time.time()
-    result = subprocess.run([sys.executable, str(HERE / fname)], cwd=HERE, env=env)
+    result = subprocess.run([sys.executable, str(HERE / "python_scripts" / fname)], cwd=HERE, env=env)
     status = "OK" if result.returncode == 0 else f"FAILED (exit code {result.returncode})"
     print(f"\n>>> Program {n} finished: {status} in {time.time() - start:.1f}s")
     return result.returncode == 0
